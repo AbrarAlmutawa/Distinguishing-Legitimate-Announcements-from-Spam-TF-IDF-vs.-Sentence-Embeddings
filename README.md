@@ -2,7 +2,9 @@
 
 NLP course project, Option 1 (Spam Detection). Compares **TF-IDF + logistic regression** with **pretrained sentence embeddings (all-MiniLM-L6-v2) + logistic regression**, with a focus on false positives for legitimate academic announcements that contain promotional vocabulary.
 
-**Runtime:** Google Colab (also works in local Jupyter). Label convention: `0` = Not spam, `1` = Spam.
+**Runtime:** 
+- Google Colab 
+- Label convention: `0` = Not spam, `1` = Spam.
 
 ## Quick start (Colab)
 1. Open `ling_spam_pipeline.ipynb` in Colab (File > Open notebook > GitHub, or upload it).
@@ -21,7 +23,7 @@ jupyter notebook ling_spam_pipeline.ipynb
 | Path | Purpose |
 |---|---|
 | `ling_spam_pipeline.ipynb` | Main notebook: Setup, Data, Method 1, Method 2, Results, Try it, Sources |
-| `data/messages.csv` | Raw Ling-Spam (Kaggle version): `subject`, `message`, `label` |
+| `data/messages.csv` | Raw Ling-Spam : `subject`, `message`, `label` |
 | `data/train.csv`, `dev.csv`, `test.csv` | Leak-free 70/15/15 splits (created by the notebook or `prepare_data.py`) |
 | `data/dedup_split_report.json` | Counts removed/grouped and the leakage check |
 | `data_utils.py` | Loading, normalising, de-duplication, group-aware split, leakage check |
@@ -37,4 +39,5 @@ jupyter notebook ling_spam_pipeline.ipynb
 - **Seed:** 42 everywhere.
 
 ## Credits
-Ling-Spam corpus (Androutsopoulos et al., 2000), Kaggle copy; scikit-learn; Sentence-BERT (Reimers and Gurevych, 2019); AI assistance from Claude (Anthropic) for drafting code, reviewed and run by the team.
+Ling-Spam corpus (Androutsopoulos et al., 2000), Kaggle copy; scikit-learn; Sentence-BERT (Reimers and Gurevych, 2019)
+
